@@ -3,6 +3,7 @@ import { Disclaimer } from '../components/Disclaimer'
 import { Icon } from '../components/Icon'
 import { InstallatieSectie } from '../components/Installeren'
 import { Schakelaar, Segment } from '../components/Keuzes'
+import { Maker } from '../components/Maker'
 import { Terugkop } from '../components/Kop'
 import { themas } from '../inhoud'
 import { useAppState } from '../state'
@@ -108,6 +109,8 @@ export function Instellingen() {
           Over Dagdosis
         </h2>
         <Disclaimer />
+        <hr className="scheiding" />
+        <Maker />
       </section>
     </main>
   )

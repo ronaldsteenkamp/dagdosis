@@ -3,6 +3,8 @@
 Elke dag 5 vragen (± 3 minuten) om je kennis als apotheker op peil te houden, met herhaling
 op basis van je antwoorden. Installeerbare webapp die offline werkt. Gemaakt door Ronald.
 
+Vragen? Ronald Steenkamp, rsteenkamp@benu.nl
+
 Live: https://ronaldsteenkamp.github.io/dagdosis/
 
 Alle voortgang staat alleen op het toestel, in IndexedDB. Er is geen backend en geen login.

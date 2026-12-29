@@ -326,6 +326,13 @@ h1:focus { outline: none; }
 .vaste-regel { display: flex; gap: 8px; font-size: 15px; font-weight: 700; color: var(--primair); padding: 2px 4px; }
 .scheiding { height: 1px; background: var(--lijn); border: 0; margin: 0; width: 100%; }
 
+/* Over Dagdosis: de maker */
+.maker { display: flex; align-items: flex-start; gap: 14px; }
+.maker img { display: block; flex: none; margin-top: 4px; }
+.maker-naam { font-size: 15px; font-weight: 700; }
+.maker-mail { display: inline-flex; align-items: center; min-height: 44px; color: var(--primair); font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+.maker-let-op { font-size: 13px; }
+
 /* Op je beginscherm */
 .stappen { list-style: decimal; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
 .stappen li::marker { font-weight: 800; color: var(--primair); }
