@@ -331,7 +331,6 @@ h1:focus { outline: none; }
 .maker img { display: block; flex: none; margin-top: 4px; }
 .maker-naam { font-size: 15px; font-weight: 700; }
 .maker-mail { display: inline-flex; align-items: center; min-height: 44px; color: var(--primair); font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
-.maker-let-op { font-size: 13px; }
 
 /* Op je beginscherm */
 .stappen { list-style: decimal; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; }

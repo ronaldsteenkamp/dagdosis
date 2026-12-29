@@ -16,7 +16,6 @@ export function Maker() {
         <a className="maker-mail" href={`mailto:${MAIL}?subject=${ONDERWERP}`}>
           {MAIL}
         </a>
-        <p className="gedempt maker-let-op">Stuur geen patiëntgegevens mee.</p>
       </div>
     </div>
   )
